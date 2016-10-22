@@ -1,2 +1,2 @@
-# Manifesto
+# About
 
